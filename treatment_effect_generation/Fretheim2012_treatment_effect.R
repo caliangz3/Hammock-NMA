@@ -23,7 +23,7 @@ name_correspond = na.omit(name_correspond)
 name_correspond = name_correspond[order(name_correspond$num),]
 
 set.seed(2026)
-n = 20000
+n = 20000-2
 thetas <- netmeta:::ranksampling(cardiovascular, 
                                  nsim = n, 
                                  pooled = "common", 

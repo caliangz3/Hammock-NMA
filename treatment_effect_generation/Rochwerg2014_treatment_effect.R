@@ -15,7 +15,7 @@ load("480931.RData")
 netrank(sepsis, small.values = "good")
 
 set.seed(2026)
-n = 20000
+n = 20000-2
 thetas <- netmeta:::ranksampling(sepsis, 
                                  nsim = n, 
                                  pooled = "common", 
